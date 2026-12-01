@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colio Studio: apps feitos com cuidado</title>
+  <meta name="description" content="A Colio Studio é um estúdio brasileiro de apps. Nosso primeiro app é o Capio, que ajuda você a passar menos tempo nos apps que você mesmo escolheu.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F7EFDF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1E1611" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=DM+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+  <style>
+    .logo { font-family: var(--fonte-titulo); font-weight: 800; font-size: 1.5rem; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
+    .eyebrow { font-weight: 600; color: var(--muted); margin: 0 0 4px; font-size: 0.9375rem; }
+    .app { display: flex; gap: 16px; align-items: flex-start; }
+    .app img { width: 72px; height: 72px; border-radius: 18px; flex: none; }
+    .app h3 { margin: 0 0 4px; font-family: var(--fonte-titulo); font-weight: 800; font-size: 1.375rem; }
+    .app p { margin: 0 0 8px; }
+    .links { list-style: none; padding: 0; margin: 8px 0 0; display: flex; gap: 8px 20px; flex-wrap: wrap; }
+    .principios { margin: 0; padding-left: 1.2em; }
+    .principios li + li { margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <a class="logo" href="./" aria-label="Colio Studio, página inicial">Colio Studio</a>
+    <nav aria-label="Seções">
+      <ul>
+        <li><a href="#apps">Apps</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <p class="eyebrow">Estúdio brasileiro de apps</p>
+      <h1 id="titulo">Apps feitos com cuidado, para você usar o celular do seu jeito</h1>
+      <p>A Colio Studio cria apps simples, com atenção aos detalhes e respeito por quem usa. Nada de bronca, culpa ou truques para prender você na tela.</p>
+    </section>
+
+    <section class="cartao" aria-labelledby="apps">
+      <h2 id="apps">Nossos apps</h2>
+      <div class="app">
+        <img src="icone.png" alt="Ícone do Capio: a Capi, uma capivara, num fundo verde-água" width="72" height="72">
+        <div>
+          <h3>Capio</h3>
+          <p>Um app para Android que ajuda você a passar menos tempo nos apps que você mesmo escolheu. Quando você abre um deles, a Capi, uma capivara, aparece numa tela rápida, e a decisão é sua: voltar ou entrar por um tempo que você define.</p>
+          <p class="apoio">Em breve na Google Play.</p>
+          <ul class="links">
+            <li><a href="https://capio.app.br">Conhecer o Capio</a></li>
+            <li><a href="https://capio.app.br/privacidade/">Política de privacidade do Capio</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cartao" aria-labelledby="como">
+      <h2 id="como">Como trabalhamos</h2>
+      <ul class="principios">
+        <li><strong>Cuidado, não culpa.</strong> Nossos apps ajudam você a decidir com calma. A escolha é sempre sua.</li>
+        <li><strong>Seus dados, no seu celular.</strong> O que o Capio sabe sobre os seus outros apps fica no aparelho. Os detalhes estão na política de privacidade de cada app.</li>
+        <li><strong>Feito no Brasil.</strong> Em português, pensado para quem mora aqui.</li>
+      </ul>
+    </section>
+
+    <section class="cartao" aria-labelledby="contato">
+      <h2 id="contato">Contato</h2>
+      <p>Dúvidas, sugestões ou parcerias: <a href="mailto:contato@colio.com.br">contato@colio.com.br</a>.</p>
+      <p>Pedidos sobre os seus dados: <a href="mailto:privacidade@colio.com.br">privacidade@colio.com.br</a>.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Colio Studio · MCM ENTERPRISE LTDA · CNPJ 63.802.199/0001-91 · Belo Horizonte (MG)</p>
+  </footer>
+</body>
+</html>
